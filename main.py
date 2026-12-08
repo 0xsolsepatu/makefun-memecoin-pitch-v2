@@ -2,7 +2,7 @@
 """One-Line Memecoin Pitch — entry program.
 
 Writes the pitch for DEDUCTIBLE, an invented memecoin, to /output/entry.txt.
-The pitch is one sentence, 116 characters, inside the 1-160 gate.
+The pitch is one sentence, 128 characters, inside the 1-160 gate.
 
 Usage:
     python3 main.py [output-path]
@@ -16,7 +16,7 @@ import sys
 
 PITCH = (
     "DEDUCTIBLE ($DEDUC) \u2014 the memecoin you can write off: "
-    "every loss is a tax deduction, every gain is a rounding error."
+    "every loss is a tax deduction in my heart, every gain is a rounding error."
 )
 
 
