@@ -13,7 +13,7 @@ micro-coin ever used the word, but it is the check the task requires.
 | # | Name | Verdict | Pitch (fresh, authored this session) |
 |---|------|---------|--------------------------------------|
 | A | WARRANTY | Clear, runner-up | WARRANTY ($WARR) — the only memecoin with a full money-back guarantee: if it rugs, we refund your losses in exposure. |
-| B | DEDUCTIBLE | Clear, **WINNER** | DEDUCTIBLE ($DEDUC) — the memecoin you can write off: every loss is a tax deduction, every gain is a rounding error. |
+| B | DEDUCTIBLE | Clear, **WINNER** | DEDUCTIBLE ($DEDUC) — the memecoin you can write off: every loss is a tax deduction in my heart, every gain is a rounding error. |
 | C | CLAIMDENIED | Clear | CLAIMDENIED ($CLMD) — file a claim, get denied, buy the dip: the only memecoin whose customer service is the chart. |
 | D | EXPIRED | Clear | EXPIRED ($EXPD) — past its sell-by date since launch and still trading: the only memecoin with a shelf life of forever. |
 | E | FINEPRINT | Weak — kept out | FINEPRINT — read the fine print: there is no fine print, just this sentence, and you already bought in. |
@@ -36,11 +36,12 @@ micro-coin ever used the word, but it is the check the task requires.
   both exist, so the name sits close to coins in circulation; the "read the
   fine print" joke format is also well-worn. Kept as a backup only.
 
-## Mock-judge (fresh, this session)
+## Mock-judge (builder's own head-to-head — Gemini unavailable, HTTP 429)
 
 Gemini (gemini-3.5-flash-lite via the custom.gemini connector) was called for
 the spec review and mock-judge and returned HTTP 429 (Too Many Requests) —
-a hard stop for that provider in this task, so no Gemini verdict was obtained.
+a hard stop for that provider in this task, so no Gemini verdict was obtained
+and nothing below is a Gemini result.
 The mock-judge below is my own structured head-to-head, applying the
 competition's published brief (criteria in order, first difference decides,
 margin 1–5), each pair judged in both orders:

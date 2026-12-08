@@ -7,9 +7,9 @@ Entry for make.fun competition `u-ninetynine99-n-one-line-memecoin-pitch-49a12b4
 ## The pitch
 
 > DEDUCTIBLE ($DEDUC) — the memecoin you can write off: every loss is a tax
-> deduction, every gain is a rounding error.
+> deduction in my heart, every gain is a rounding error.
 
-One sentence, 116 characters (gate: 1–160). The coin is invented; the name
+One sentence, 128 characters (gate: 1–160). The coin is invented; the name
 was checked by web search on 8 Dec 2026 and no real coin called DEDUCTIBLE
 exists.
 
@@ -36,5 +36,6 @@ produce byte-identical output.
 
 - `main.py` — the entry program.
 - `CANDIDATES.md` — the candidate names considered, the name checks, and the
-  mock-judge head-to-head that picked DEDUCTIBLE.
+  mock-judge head-to-head (the builder's own — Gemini returned HTTP 429, so
+  no Gemini verdict exists) that picked DEDUCTIBLE.
 - `LICENSE` — MIT.
