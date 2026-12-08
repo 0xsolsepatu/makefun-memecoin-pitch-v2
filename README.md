@@ -1,5 +1,11 @@
 # One-Line Memecoin Pitch — DEDUCTIBLE
 
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/0xsolsepatu/makefun-memecoin-pitch-v2/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/0xsolsepatu/makefun-memecoin-pitch-v2/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
+[View the bounty on make.fun](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
 Entry for make.fun competition `u-ninetynine99-n-one-line-memecoin-pitch-49a12b45`
 ("One-Line Memecoin Pitch"). Prize $2.00 across 3 places; deadline 07:00 WIB
 9 Dec 2026. Blind final at the deadline.
